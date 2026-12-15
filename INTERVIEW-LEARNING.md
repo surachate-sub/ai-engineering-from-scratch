@@ -11,9 +11,11 @@
 | Id | Date | Item | Mode | Level | Grade | Hints | Gaps | Supersedes | Note |
 |----|------|------|------|-------|-------|-------|------|------------|------|
 | A-0001 | 2026-12-15 | math-classical-ml/reverse-mode-one-pass | question | 2 | partial | 0 | G-0001, G-0002 | | reverse ได้ gradient ทุก weight รอบเดียว; บอกว่า forward แม่นยำกว่า |
+| A-0002 | 2026-12-15 | math-classical-ml/reverse-mode-one-pass#f1 | question | 2 | partial | 1 | G-0003 | | ตอบ "ไม่รู้" ก่อน; หลังคำใบ้ตอบได้ว่า t.grad เป็น 0 ถ้าเรียกผิดลำดับ x.grad ผิด แต่ยังไม่ได้พูดกฎทั่วไป |
 
 ## Gaps
 | Id | Date | Item | Gap | Targets | Status | Due | Supersedes |
 |----|------|------|-----|---------|--------|-----|------------|
 | G-0001 | 2026-12-15 | math-classical-ml/reverse-mode-one-pass | why one scalar loss with millions of inputs favours reverse, and when forward wins (few inputs, many outputs) | phases/01-math-foundations/05-chain-rule-and-autodiff | open | 2026-12-16 | |
 | G-0002 | 2026-12-15 | math-classical-ml/reverse-mode-one-pass | both modes are equally exact, the difference is cost | phases/01-math-foundations/05-chain-rule-and-autodiff | open | 2026-12-16 | |
+| G-0003 | 2026-12-15 | math-classical-ml/reverse-mode-one-pass#f1 | a node must receive the full gradient from every consumer before it passes gradient to its children (rule, not just one example) | phases/01-math-foundations/05-chain-rule-and-autodiff | open | 2026-12-16 | |
