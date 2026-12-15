@@ -12,6 +12,7 @@
 |----|------|------|------|-------|-------|-------|------|------------|------|
 | A-0001 | 2026-12-15 | math-classical-ml/reverse-mode-one-pass | question | 2 | partial | 0 | G-0001, G-0002 | | reverse ได้ gradient ทุก weight รอบเดียว; บอกว่า forward แม่นยำกว่า |
 | A-0002 | 2026-12-15 | math-classical-ml/reverse-mode-one-pass#f1 | question | 2 | partial | 1 | G-0003 | | ตอบ "ไม่รู้" ก่อน; หลังคำใบ้ตอบได้ว่า t.grad เป็น 0 ถ้าเรียกผิดลำดับ x.grad ผิด แต่ยังไม่ได้พูดกฎทั่วไป |
+| A-0003 | 2026-12-15 | math-classical-ml/reverse-mode-one-pass#f2 | question | 3 | working | 0 | none | | ตอบ 1,000,000 รอบ ตัวเลขถูก ยังไม่ได้อธิบายว่าเป็นหนึ่งรอบต่อ input หนึ่งตัว |
 
 ## Gaps
 | Id | Date | Item | Gap | Targets | Status | Due | Supersedes |
