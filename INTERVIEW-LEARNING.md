@@ -15,6 +15,7 @@
 | A-0003 | 2026-12-15 | math-classical-ml/reverse-mode-one-pass#f2 | question | 3 | working | 0 | none | | ตอบ 1,000,000 รอบ ตัวเลขถูก ยังไม่ได้อธิบายว่าเป็นหนึ่งรอบต่อ input หนึ่งตัว |
 | A-0004 | 2026-12-15 | math-classical-ml/reverse-mode-one-pass#f3 | question | 3 | missed | 0 | G-0004 | | ตอบว่าไม่รู้ |
 | A-0005 | 2026-12-15 | math-classical-ml/scaler-fit-before-split | question | 2 | missed | 0 | G-0005, G-0006 | | ตอบว่าให้น้ำหนัก training set เยอะไปจน overfit |
+| A-0006 | 2026-12-15 | math-classical-ml/scaler-fit-before-split#f1 | question | 2 | missed | 0 | G-0007 | | ตอบว่าไม่รู้ |
 
 ## Gaps
 | Id | Date | Item | Gap | Targets | Status | Due | Supersedes |
@@ -25,3 +26,4 @@
 | G-0004 | 2026-12-15 | math-classical-ml/reverse-mode-one-pass#f3 | what a dual number is and how it carries a derivative | phases/01-math-foundations/05-chain-rule-and-autodiff | open | 2026-12-16 | |
 | G-0005 | 2026-12-15 | math-classical-ml/scaler-fit-before-split | name the fault as data leakage: a scaler fit on all rows carries test statistics into training | phases/02-ml-fundamentals/09-model-evaluation | open | 2026-12-16 | |
 | G-0006 | 2026-12-15 | math-classical-ml/scaler-fit-before-split | split first, fit every preprocessing step on training rows only, then apply it to validation and test | phases/02-ml-fundamentals/09-model-evaluation | open | 2026-12-16 | |
+| G-0007 | 2026-12-15 | math-classical-ml/scaler-fit-before-split#f1 | the same leak inside k-fold: a transform fit on all rows before the folds leaks across every fold, so fit it inside each training fold | phases/02-ml-fundamentals/09-model-evaluation | open | 2026-12-16 | |
