@@ -16,6 +16,7 @@
 | A-0004 | 2026-12-15 | math-classical-ml/reverse-mode-one-pass#f3 | question | 3 | missed | 0 | G-0004 | | ตอบว่าไม่รู้ |
 | A-0005 | 2026-12-15 | math-classical-ml/scaler-fit-before-split | question | 2 | missed | 0 | G-0005, G-0006 | | ตอบว่าให้น้ำหนัก training set เยอะไปจน overfit |
 | A-0006 | 2026-12-15 | math-classical-ml/scaler-fit-before-split#f1 | question | 2 | missed | 0 | G-0007 | | ตอบว่าไม่รู้ |
+| A-0007 | 2026-12-15 | math-classical-ml/scaler-fit-before-split#f2 | question | 2 | working | 1 | none | | เลือกวิธีที่ทำให้โมเดลตรงกับผล test มากที่สุด (ยังไม่พูดว่า test กลายเป็น validation ชุดที่สอง) |
 
 ## Gaps
 | Id | Date | Item | Gap | Targets | Status | Due | Supersedes |
